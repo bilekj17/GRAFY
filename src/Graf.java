@@ -23,7 +23,11 @@ public class Graf {
     }
 
     public void addH(Vrchol a, Vrchol b) {
-        hrany.add(new Hrana(a, b));
+        if (a != null && b != null) {
+            hrany.add(new Hrana(a, b));
+        }else{
+            System.err.println("error");
+        }
     }
 
     public void vypisC(){
